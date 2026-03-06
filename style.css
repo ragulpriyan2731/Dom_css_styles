@@ -1,4 +1,11 @@
 .register-button{
     border: none;
+    background-color: black;
+    color: aliceblue;
+    padding: 15px;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+
     
 }
